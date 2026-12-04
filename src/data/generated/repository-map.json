@@ -1,18 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:54:17.533Z",
+  "generatedAt": "2026-12-04T02:52:14.580Z",
   "data": {
     "nodes": [
-      {
-        "id": "MediaCrawler",
-        "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-        "description_vi": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-        "group": "Python",
-        "size": null,
-        "tech": [
-          "Python"
-        ]
-      },
       {
         "id": "Nicord",
         "description": "No description available.",
@@ -333,36 +323,6 @@
       }
     ],
     "links": [
-      {
-        "source": "MediaCrawler",
-        "target": "nicodolas",
-        "label": "Both use Python"
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "OdooAccessViusalizer",
-        "label": "Both use Python"
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Odoo_DeleteAnyThing",
-        "label": "Both use Python"
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "OdooDataQualitySuiteAddons",
-        "label": "Both use Python"
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Kmeans_AdvisoryMajor",
-        "label": "Both use Python"
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Bigdata",
-        "label": "Both use Python"
-      },
       {
         "source": "PersonalWebsite",
         "target": "HUIT-DRL",
