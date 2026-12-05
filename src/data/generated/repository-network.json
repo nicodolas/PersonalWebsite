@@ -1,20 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:54:17.568Z",
+  "generatedAt": "2026-12-05T10:13:43.917Z",
   "data": {
     "nodes": [
-      {
-        "id": "MediaCrawler",
-        "name": "MediaCrawler",
-        "description_vi": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-        "group": "Python",
-        "size": 5,
-        "tech": [
-          "Python"
-        ],
-        "era": "Kỷ Nguyên AI Tác Nhân & Hệ Thống Cao Cấp",
-        "currentBrainConnection": false
-      },
       {
         "id": "Nicord",
         "name": "Nicord",
@@ -402,36 +390,6 @@
       }
     ],
     "links": [
-      {
-        "source": "MediaCrawler",
-        "target": "nicodolas",
-        "weight": 1
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "OdooAccessViusalizer",
-        "weight": 1
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Odoo_DeleteAnyThing",
-        "weight": 1
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "OdooDataQualitySuiteAddons",
-        "weight": 1
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Kmeans_AdvisoryMajor",
-        "weight": 1
-      },
-      {
-        "source": "MediaCrawler",
-        "target": "Bigdata",
-        "weight": 1
-      },
       {
         "source": "PersonalWebsite",
         "target": "HUIT-DRL",
