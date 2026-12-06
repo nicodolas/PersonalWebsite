@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:54:17.413Z",
+  "generatedAt": "2026-12-06T09:55:02.001Z",
   "data": {
     "projects": [
       {
-        "id": "MediaCrawler",
-        "title": "MediaCrawler",
+        "id": "NRO",
+        "title": "NRO",
         "status": "building",
         "progress": 75,
-        "commits_count": 2996,
-        "tech_stack": [
-          "Python"
-        ],
-        "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-        "description_vi": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
+        "commits_count": 28643,
+        "tech_stack": [],
+        "description": "No description available.",
+        "description_vi": "No description available.",
         "stars": 0,
         "forks": 0
       },
@@ -22,7 +20,7 @@
         "title": "Nicord",
         "status": "building",
         "progress": 75,
-        "commits_count": 400,
+        "commits_count": 76,
         "tech_stack": [
           "Rust"
         ],
@@ -36,7 +34,7 @@
         "title": "PersonalWebsite",
         "status": "building",
         "progress": 75,
-        "commits_count": 9365,
+        "commits_count": 9366,
         "tech_stack": [
           "TypeScript"
         ],
@@ -50,7 +48,7 @@
         "title": "nicodolas",
         "status": "building",
         "progress": 75,
-        "commits_count": 168,
+        "commits_count": 170,
         "tech_stack": [
           "Python"
         ],
