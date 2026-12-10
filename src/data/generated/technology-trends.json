@@ -1,66 +1,66 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:54:17.412Z",
+  "generatedAt": "2026-12-10T16:23:17.892Z",
   "data": {
     "trends": [
       {
         "language": "Python",
-        "repos_count": 7,
-        "percentage": 21.9,
+        "repos_count": 6,
+        "percentage": 19.4,
         "trend": "rising"
       },
       {
         "language": "TypeScript",
         "repos_count": 5,
-        "percentage": 15.6,
+        "percentage": 16.1,
         "trend": "rising"
       },
       {
         "language": "HTML",
         "repos_count": 5,
-        "percentage": 15.6,
+        "percentage": 16.1,
         "trend": "declining"
       },
       {
         "language": "JavaScript",
         "repos_count": 4,
-        "percentage": 12.5,
+        "percentage": 12.9,
         "trend": "rising"
       },
       {
         "language": "Dart",
         "repos_count": 2,
-        "percentage": 6.3,
+        "percentage": 6.5,
         "trend": "rising"
       },
       {
         "language": "C#",
         "repos_count": 2,
-        "percentage": 6.3,
+        "percentage": 6.5,
         "trend": "rising"
       },
       {
         "language": "C++",
         "repos_count": 2,
-        "percentage": 6.3,
+        "percentage": 6.5,
         "trend": "declining"
       },
       {
         "language": "Rust",
         "repos_count": 1,
-        "percentage": 3.1,
+        "percentage": 3.2,
         "trend": "rising"
       },
       {
         "language": "Go",
         "repos_count": 1,
-        "percentage": 3.1,
+        "percentage": 3.2,
         "trend": "rising"
       },
       {
         "language": "Lua",
         "repos_count": 1,
-        "percentage": 3.1,
+        "percentage": 3.2,
         "trend": "declining"
       }
     ]
