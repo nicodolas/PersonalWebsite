@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:54:17.567Z",
+  "generatedAt": "2026-12-11T17:40:00.524Z",
   "data": {
     "nodes": [
       {
         "id": "Python",
         "label": "Python",
         "type": "language",
-        "count": 7
+        "count": 6
       },
       {
         "id": "TypeScript",
