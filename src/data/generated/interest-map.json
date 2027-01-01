@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:59:49.587Z",
+  "generatedAt": "2027-01-01T09:19:51.346Z",
   "data": {
     "nodes": [
       {
@@ -188,12 +188,12 @@
       },
       {
         "source": "era-2026",
-        "target": "Rust",
+        "target": "TypeScript",
         "weight": 70
       },
       {
         "source": "era-2026",
-        "target": "TypeScript",
+        "target": "Rust",
         "weight": 70
       },
       {
@@ -294,11 +294,6 @@
       {
         "source": "era-2025",
         "target": "achievement-3D Graphics Integration",
-        "weight": 80
-      },
-      {
-        "source": "era-2026",
-        "target": "achievement-Repository Collector",
         "weight": 80
       },
       {
