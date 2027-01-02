@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:59:49.407Z",
+  "generatedAt": "2027-01-02T08:48:54.970Z",
   "data": {
     "eras": [
       {
@@ -9,15 +9,16 @@
         "title_vi": "Kỷ Nguyên AI Tác Nhân & Hệ Thống Cao Cấp",
         "description": "Mastering advanced web engineering, workflow automation, and agentic systems built with Next.js 15/16 and n8n.",
         "description_vi": "Làm chủ kỹ nghệ web nâng cao, tự động hóa quy trình và hệ thống AI tác nhân sử dụng Next.js 15/16 và n8n.",
-        "commits": 67693,
+        "commits": 67735,
         "technologies": [
-          "Rust",
           "TypeScript",
+          "Rust",
           "Python",
           "Dart",
           "Go"
         ],
         "repos": [
+          "pricechecker",
           "NRO",
           "Nicord",
           "PersonalWebsite",
@@ -27,7 +28,6 @@
           "Odoo_DeleteAnyThing",
           "nicogym",
           "nicoquote",
-          "pricechecker",
           "OdooDataQualitySuiteAddons",
           "Kashy",
           "claw-code"

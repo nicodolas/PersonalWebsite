@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:59:49.588Z",
+  "generatedAt": "2027-01-02T08:48:55.100Z",
   "data": {
     "nodes": [
+      {
+        "id": "pricechecker",
+        "name": "pricechecker",
+        "description_vi": "Chưa có mô tả.",
+        "group": "TypeScript",
+        "size": 5,
+        "tech": [
+          "TypeScript"
+        ],
+        "era": "Kỷ Nguyên AI Tác Nhân & Hệ Thống Cao Cấp",
+        "currentBrainConnection": false
+      },
       {
         "id": "NRO",
         "name": "NRO",
@@ -119,18 +131,6 @@
           "TypeScript"
         ],
         "era": "Kỷ Nguyên Full-Stack, IoT & Tích Hợp AI",
-        "currentBrainConnection": false
-      },
-      {
-        "id": "pricechecker",
-        "name": "pricechecker",
-        "description_vi": "Chưa có mô tả.",
-        "group": "TypeScript",
-        "size": 5,
-        "tech": [
-          "TypeScript"
-        ],
-        "era": "Kỷ Nguyên AI Tác Nhân & Hệ Thống Cao Cấp",
         "currentBrainConnection": false
       },
       {
@@ -401,6 +401,26 @@
     ],
     "links": [
       {
+        "source": "pricechecker",
+        "target": "PersonalWebsite",
+        "weight": 1
+      },
+      {
+        "source": "pricechecker",
+        "target": "HUIT-DRL",
+        "weight": 1
+      },
+      {
+        "source": "pricechecker",
+        "target": "nicoquote",
+        "weight": 1
+      },
+      {
+        "source": "pricechecker",
+        "target": "frontend-milk-tea",
+        "weight": 1
+      },
+      {
         "source": "PersonalWebsite",
         "target": "HUIT-DRL",
         "weight": 1
@@ -413,11 +433,6 @@
       {
         "source": "PersonalWebsite",
         "target": "frontend-milk-tea",
-        "weight": 1
-      },
-      {
-        "source": "PersonalWebsite",
-        "target": "pricechecker",
         "weight": 1
       },
       {
@@ -453,11 +468,6 @@
       {
         "source": "HUIT-DRL",
         "target": "frontend-milk-tea",
-        "weight": 1
-      },
-      {
-        "source": "HUIT-DRL",
-        "target": "pricechecker",
         "weight": 1
       },
       {
@@ -503,16 +513,6 @@
       {
         "source": "nicoquote",
         "target": "frontend-milk-tea",
-        "weight": 1
-      },
-      {
-        "source": "nicoquote",
-        "target": "pricechecker",
-        "weight": 1
-      },
-      {
-        "source": "frontend-milk-tea",
-        "target": "pricechecker",
         "weight": 1
       },
       {

@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:59:49.562Z",
+  "generatedAt": "2027-01-02T08:48:55.082Z",
   "data": {
     "nodes": [
+      {
+        "id": "pricechecker",
+        "description": "No description available.",
+        "description_vi": "No description available.",
+        "group": "TypeScript",
+        "size": null,
+        "tech": [
+          "TypeScript"
+        ]
+      },
       {
         "id": "NRO",
         "description": "No description available.",
@@ -95,16 +105,6 @@
         "id": "frontend-milk-tea",
         "description": "TypeScript frontend for the Milk-Tea Web Shop — built with Next.js, featuring cart, checkout, and product catalog.",
         "description_vi": "TypeScript frontend for the Milk-Tea Web Shop — built with Next.js, featuring cart, checkout, and product catalog.",
-        "group": "TypeScript",
-        "size": null,
-        "tech": [
-          "TypeScript"
-        ]
-      },
-      {
-        "id": "pricechecker",
-        "description": "No description available.",
-        "description_vi": "No description available.",
         "group": "TypeScript",
         "size": null,
         "tech": [
@@ -332,6 +332,26 @@
     ],
     "links": [
       {
+        "source": "pricechecker",
+        "target": "PersonalWebsite",
+        "label": "Both use TypeScript"
+      },
+      {
+        "source": "pricechecker",
+        "target": "HUIT-DRL",
+        "label": "Both use TypeScript"
+      },
+      {
+        "source": "pricechecker",
+        "target": "nicoquote",
+        "label": "Both use TypeScript"
+      },
+      {
+        "source": "pricechecker",
+        "target": "frontend-milk-tea",
+        "label": "Both use TypeScript"
+      },
+      {
         "source": "PersonalWebsite",
         "target": "HUIT-DRL",
         "label": "Both use TypeScript"
@@ -344,11 +364,6 @@
       {
         "source": "PersonalWebsite",
         "target": "frontend-milk-tea",
-        "label": "Both use TypeScript"
-      },
-      {
-        "source": "PersonalWebsite",
-        "target": "pricechecker",
         "label": "Both use TypeScript"
       },
       {
@@ -384,11 +399,6 @@
       {
         "source": "HUIT-DRL",
         "target": "frontend-milk-tea",
-        "label": "Both use TypeScript"
-      },
-      {
-        "source": "HUIT-DRL",
-        "target": "pricechecker",
         "label": "Both use TypeScript"
       },
       {
@@ -434,16 +444,6 @@
       {
         "source": "nicoquote",
         "target": "frontend-milk-tea",
-        "label": "Both use TypeScript"
-      },
-      {
-        "source": "nicoquote",
-        "target": "pricechecker",
-        "label": "Both use TypeScript"
-      },
-      {
-        "source": "frontend-milk-tea",
-        "target": "pricechecker",
         "label": "Both use TypeScript"
       },
       {

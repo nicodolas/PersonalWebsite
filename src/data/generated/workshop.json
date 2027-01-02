@@ -1,8 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T08:59:49.454Z",
+  "generatedAt": "2027-01-02T08:48:55.002Z",
   "data": {
     "projects": [
+      {
+        "id": "pricechecker",
+        "title": "pricechecker",
+        "status": "building",
+        "progress": 75,
+        "commits_count": 63,
+        "tech_stack": [
+          "TypeScript"
+        ],
+        "description": "No description available.",
+        "description_vi": "No description available.",
+        "stars": 0,
+        "forks": 0
+      },
       {
         "id": "NRO",
         "title": "NRO",
@@ -34,7 +48,7 @@
         "title": "PersonalWebsite",
         "status": "building",
         "progress": 75,
-        "commits_count": 9366,
+        "commits_count": 9367,
         "tech_stack": [
           "TypeScript"
         ],
@@ -48,7 +62,7 @@
         "title": "nicodolas",
         "status": "building",
         "progress": 75,
-        "commits_count": 194,
+        "commits_count": 196,
         "tech_stack": [
           "Python"
         ],
@@ -138,20 +152,6 @@
         ],
         "description": "TypeScript frontend for the Milk-Tea Web Shop — built with Next.js, featuring cart, checkout, and product catalog.",
         "description_vi": "TypeScript frontend for the Milk-Tea Web Shop — built with Next.js, featuring cart, checkout, and product catalog.",
-        "stars": 0,
-        "forks": 0
-      },
-      {
-        "id": "pricechecker",
-        "title": "pricechecker",
-        "status": "building",
-        "progress": 75,
-        "commits_count": 40,
-        "tech_stack": [
-          "TypeScript"
-        ],
-        "description": "No description available.",
-        "description_vi": "No description available.",
         "stars": 0,
         "forks": 0
       },
